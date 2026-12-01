@@ -1,174 +1,196 @@
 body {
+    font-family: Arial;
     margin: 0;
-    padding-top: 95px;
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f9;
+    padding: 0;
+    background-color: white;
 }
 
-.container {
-    max-width: 1200px;
-    margin: 0 auto;
+header {
+    background-color: rgb(49, 50, 50);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
     padding: 20px;
 }
 
 .menu {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color: #f8f8f8;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
-    position: fixed;
+    position: sticky;
     top: 0;
-    height: 80px;
-    left: 0;
-    right: 0;
-    z-index: 9999;
-    padding: 0 30px;
-}
-
-h1 {
-    margin: 0;
-    font-size: 28px;
-}
-
-.menu ul {
-    display: flex;
-    list-style-type: none;
-    gap: 15px;
-    padding: 0;
-    margin: 0;
-}
-
-.a {
-    text-decoration: none;
-    color: black;
-    font-size: 16px;
-    font-weight: 500;
-    cursor: pointer;
-    background-color: aqua;
-    border-radius: 5px;
-    padding: 8px 15px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: background-color 0.3s;
-}
-
-.a:hover {
-    background-color: #00cccc;
-}
-
-.product-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-}
-
-.product-card {
-    background: #ffffff;
-    border: 1px solid #ddd;
-    border-radius: 8px;
+    background-color: white;
     padding: 20px;
+    z-index: 9999;
+    border-bottom: 1px solid rgb(174, 174, 174);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+.products-container {
     display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-    transition: transform 0.3s;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
-.product-card:hover {
+.product1 {
+    position: relative;
+    width: 300px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    background-color: white;
+    transition: all 0.3s ease;
+}
+
+.product1:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     transform: translateY(-5px);
+    cursor: pointer;
 }
 
-.product-card img {
-    width: 100%;
-    height: 240px;
-    object-fit: cover;
+.product2 {
+    position: relative;
+    width: 300px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    background-color: white;
+    transition: all 0.3s ease;
+}
+
+.product2:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
+.product3 {
+    position: relative;
+    width: 300px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    background-color: white;
+    transition: all 0.3s ease;
+}
+
+.product3:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
+.discount {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
     border-radius: 5px;
-}
-
-.product-title {
-    font-size: 20px;
-    margin: 15px 0 10px 0;
-}
-
-.description {
-    font-size: 14px;
-    color: #666;
-    margin-bottom: 15px;
+    font-weight: bold;
 }
 
 .price {
-    font-size: 18px;
     font-weight: bold;
-    color: #333;
-    margin-bottom: 15px;
+    color: green;
+    font-size: 1.2rem;
 }
 
-.buy-button {
-    background-color: #ff4757;
+.banner {
+    position: relative;
+    width: 500px;
+    margin: 20px 0;
+}
+
+.banner img {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+
+.banner-button {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    padding: 10px 20px;
+    background-color: #007bff;
     color: white;
     border: none;
-    padding: 10px;
-    font-size: 16px;
-    border-radius: 5px;
     cursor: pointer;
-    transition: background-color 0.3s;
+    border-radius: 5px;
 }
 
-.buy-button:hover {
-    background-color: #ff6b81;
+.static-box {
+    position: static;
+    border: 1px solid black;
+    padding: 20px;
+    margin: 10px 0;
+    top: 50px;
 }
 
-@media (max-width: 900px) {
-    .product-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-    
-    h1 {
-        font-size: 24px;
-    }
+.relative-box {
+    position: relative;
+    display: inline-block;
+    top: 20px;
+    left: 40px;
+    border: 2px solid blue;
+    padding: 20px;
+    margin: 20px 0;
+    background-color: rgb(173, 216, 230);
 }
 
-@media (max-width: 600px) {
-    body {
-        padding-top: 130px;
-    }
+.help {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: #28a745;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    z-index: 9999;
+}
 
-    .menu {
-        flex-direction: column;
-        height: auto;
-        padding: 10px;
-        align-items: stretch;
-        text-align: center;
-    }
+.layers {
+    position: relative;
+    height: 250px;
+    margin-top: 20px;
+    border: 1px dashed black;
+}
 
-    .menu h1 {
-        padding: 5px 0;
-    }
+.box1 {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    width: 150px;
+    height: 100px;
+    z-index: 1;
+    background-color: orange;
+    padding: 10px;
+    box-sizing: border-box;
+}
 
-    .menu ul {
-        flex-direction: column;
-        gap: 8px;
-        width: 100%;
-    }
-
-    .a {
-        width: 100%;
-        box-sizing: border-box;
-    }
-
-    .product-grid {
-        grid-template-columns: 1fr;
-        gap: 15px;
-    }
-
-    .container {
-        padding: 10px;
-    }
-
-    .product-title {
-        font-size: 18px;
-        margin: 10px 0 5px 0;
-    }
+.box2 {
+    position: absolute;
+    top: 70px;
+    left: 100px;
+    width: 150px;
+    height: 100px;
+    z-index: 2;
+    background-color: lightblue;
+    padding: 10px;
+    box-sizing: border-box;
 }
