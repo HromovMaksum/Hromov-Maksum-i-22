@@ -3,69 +3,83 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tech Store</title>
+    <title>Comfy - Інтернет-магазин</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <h1>Tech Store</h1>
+    <header class="menu">
+      <h1>Comfy</h1>
+      <nav class="site_navigation">
+        <ul>
+          <li><a href="index.html" class="a">Головна</a></li>
+          <li><a href="about.html" class="a">Про нас</a></li>
+          <li><a href="contact.html" class="a">Контакти</a></li>
+        </ul>
+      </nav>
     </header>
 
-    <nav class="menu">
-      <a href="#">Головна</a>
-      <a href="#">Товари</a>
-      <a href="#">Контакти</a>
-    </nav>
+    <main class="container">
+      <div class="product-grid">
+        <article class="product-card">
+          <img src="images/product1.jpg" alt="Електричний чайник" />
+          <h2 class="product-title">Електричний чайник</h2>
+          <p class="description">
+            Це якісний електричний чайник для швидкого нагрівання води
+          </p>
+          <span class="price">$10</span>
+          <button class="buy-button">Купити</button>
+        </article>
 
-    <main>
-      <h2>Популярні товари</h2>
+        <article class="product-card">
+          <img src="images/product2.jfif" alt="Пральна машина" />
+          <h2 class="product-title">Пральна машина</h2>
+          <p class="description">
+            Це якісна пральна машина для ефективної чищення одягу
+          </p>
+          <span class="price">$20</span>
+          <button class="buy-button">Купити</button>
+        </article>
 
-      <div class="products-container">
-        <div class="product1">
-          <span class="discount">-20%</span>
-          <h2>Ноутбук</h2>
-          <p>Ноутбук для навчання та роботи.</p>
-          <p class="price">25 000 грн</p>
-        </div>
+        <article class="product-card">
+          <img src="images/product3.jpg" alt="Смартфон" />
+          <h2 class="product-title">Смартфон</h2>
+          <p class="description">
+            Це сучасний смартфон з високоякісною камерою та потужним процесором
+          </p>
+          <span class="price">$30</span>
+          <button class="buy-button">Купити</button>
+        </article>
 
-        <div class="product3">
-          <span class="discount">-15%</span>
-          <h2>Смартфон</h2>
-          <p>Потужний смартфон з якісною камерою.</p>
-          <p class="price">15 000 грн</p>
-        </div>
+        <article class="product-card">
+          <img src="images/product4.webp" alt="Спортивний автомобіль" />
+          <h2 class="product-title">Спортивний автомобіль</h2>
+          <p class="description">
+            Це швидкий і потужний автомобіль для екстремальних гонок
+          </p>
+          <span class="price">$40</span>
+          <button class="buy-button">Купити</button>
+        </article>
 
-        <div class="product2">
-          <span class="discount">-10%</span>
-          <h2>Навушники</h2>
-          <p>Бездротові навушники для музики та дзвінків.</p>
-          <p class="price">3 500 грн</p>
-        </div>
+        <article class="product-card">
+          <img src="images/product5.jfif" alt="Навушники" />
+          <h2 class="product-title">Навушники</h2>
+          <p class="description">
+            Це якісні навушники для комфортного прослуховування музики
+          </p>
+          <span class="price">$50</span>
+          <button class="buy-button">Купити</button>
+        </article>
+
+        <article class="product-card">
+          <img src="images/product6.jpg" alt="Будинок" />
+          <h2 class="product-title">Будинок</h2>
+          <p class="description">
+            Це чудовий будинок для комфортного проживання
+          </p>
+          <span class="price">$60</span>
+          <button class="buy-button">Купити</button>
+        </article>
       </div>
-
-      <h2>Банер</h2>
-      <div class="banner">
-        <img src="images/1.avif" alt="Реклама" /">
-        <button class="banner-button">Детальніше</button>
-      </div>
-
-      <h2>Блоки зі статичним позиціонуванням</h2>
-      <div class="static-box">Перший блок</div>
-      <div class="static-box">Другий блок</div>
-      <div class="static-box">Третій блок</div>
-
-      <h2>Блок з відносним позиціонуванням</h2>
-      <div class="relative-box">Цей блок зміщений</div>
-
-      <h2>Накладання елементів (z-index)</h2>
-      <div class="layers">
-        <div class="box1">Блок 1</div>
-        <div class="box2">Блок 2</div>
-      </div>
-
-      <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
     </main>
-
-    <button class="help">Допомога</button>
   </body>
 </html>
