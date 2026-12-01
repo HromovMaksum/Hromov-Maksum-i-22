@@ -3,139 +3,69 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>НовиниUA</title>
+    <title>Tech Store</title>
     <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
   </head>
   <body>
-    <div class="layout">
-      <header class="header">
-        <div class="logo">
-          <h1>НовиниUA</h1>
+    <header>
+      <h1>Tech Store</h1>
+    </header>
+
+    <nav class="menu">
+      <a href="#">Головна</a>
+      <a href="#">Товари</a>
+      <a href="#">Контакти</a>
+    </nav>
+
+    <main>
+      <h2>Популярні товари</h2>
+
+      <div class="products-container">
+        <div class="product1">
+          <span class="discount">-20%</span>
+          <h2>Ноутбук</h2>
+          <p>Ноутбук для навчання та роботи.</p>
+          <p class="price">25 000 грн</p>
         </div>
-        <nav class="nav">
-          <a href="#">Головна</a>
-          <a href="#">Політика</a>
-          <a href="#">Економіка</a>
-          <a href="#">Спорт</a>
-          <a href="#">Контакти</a>
-        </nav>
-      </header>
 
-      <main class="main-content">
-        <div class="news-grid">
-          <article class="news-item">
-            <img src="images/1.jpg" alt="Feature News" />
-            <div class="news-content">
-              <span class="tag">Головне</span>
-              <h2>
-                Новий раунд переговорів щодо війни в Україні за участі Європи.
-              </h2>
-              <p>
-                Після раунду тристоронніх перемовин (Україна, США, РФ) в
-                Абу-Дабі спецпосланці президента США Стів Віткофф та Джаред
-                Кушнер прибули до...
-              </p>
-            </div>
-          </article>
-
-          <article class="news-item">
-            <img src="images/2.webp" alt="Feature News" />
-            <div class="news-content">
-              <span class="tag">Головне</span>
-              <h2>Активація діалогу між США та Китаєм перед самітом АТЕС.</h2>
-              <p>
-                Держсекретар США Марко Рубіо та міністр закордонних справ Китаю
-                Ван Ї провели телефонну розмову, під час якої обговорили питання
-                безпеки та
-              </p>
-            </div>
-          </article>
-
-          <article class="news-item">
-            <img src="images/3.jpg" alt="Feature News" />
-            <div class="news-content">
-              <h2>Відставка гендиректора Nvidia.</h2>
-              <p>
-                Дженсен Хуанг залишив посаду генерального директора компанії
-                Nvidia на тлі гучного шпигунського скандалу.
-              </p>
-            </div>
-          </article>
-
-          <article class="news-item">
-            <img src="images/4.webp" alt="Feature News" />
-            <div class="news-content">
-              <h2>Гігантський корал в Індійському океані.</h2>
-              <p>
-                Науковці виявили в Індійському океані колосальний корал, довжина
-                якого дорівнює приблизно сотні автобусів.
-              </p>
-            </div>
-          </article>
-
-          <article class="news-item">
-            <img src="images/5.jpg" alt="Feature News" />
-            <div class="news-content">
-              <h2>Мікропластик змінює колір океану.</h2>
-              <p>
-                Дослідники виявили, що мікропластик в океані змінює його колір,
-                що може мати негативний вплив на морські екосистеми.
-              </p>
-            </div>
-          </article>
-
-          <article class="news-item">
-            <img src="images/6.webp" alt="Feature News" />
-            <div class="news-content">
-              <h2>Арешт брата угорського прем'єра міністра.</h2>
-              <p>
-                В Угорщині відправили під варту Арона Орбана, який фігурував у
-                розслідуванні щодо можливих зловживань під час видачі дозволів
-                на проживання для іноземців.
-              </p>
-            </div>
-          </article>
-
-          <article class="news-item">
-            <img src="images/7.jpg" alt="Feature News" />
-            <div class="news-content">
-              <h2>Мільйонний страйк в Іспанії.</h2>
-              <p>
-                У країні відбулася масштабна акція протесту за участі близько
-                мільйона людей, яка переросла у сутички.
-              </p>
-            </div>
-          </article>
-
-          <article class="news-item">
-            <img src="images/8.jpg" alt="Feature News" />
-            <div class="news-content">
-              <h2>Рекордна лінія сортування кавунів в Італії.</h2>
-              <p>
-                В Італії запустили нову автоматизовану аграрну лінію для
-                сортування кавунів із середньою продуктивністю 100 тонн на
-                годину.
-              </p>
-            </div>
-          </article>
+        <div class="product3">
+          <span class="discount">-15%</span>
+          <h2>Смартфон</h2>
+          <p>Потужний смартфон з якісною камерою.</p>
+          <p class="price">15 000 грн</p>
         </div>
-      </main>
 
-      <aside class="sidebar">
-        <h3>Популярне</h3>
-        <ul class="popular-news">
-          <li><a href="#">Новина 1</a></li>
-          <li><a href="#">Новина 2</a></li>
-          <li><a href="#">Новина 3</a></li>
-          <li><a href="#">Новина 4</a></li>
-          <li><a href="#">Новина 5</a></li>
-        </ul>
-      </aside>
+        <div class="product2">
+          <span class="discount">-10%</span>
+          <h2>Навушники</h2>
+          <p>Бездротові навушники для музики та дзвінків.</p>
+          <p class="price">3 500 грн</p>
+        </div>
+      </div>
 
-      <footer class="footer">
-        <p>&copy; 2026 НовиниUA. Всі права захищені.</p>
-      </footer>
-    </div>
+      <h2>Банер</h2>
+      <div class="banner">
+        <img src="images/1.avif" alt="Реклама" /">
+        <button class="banner-button">Детальніше</button>
+      </div>
+
+      <h2>Блоки зі статичним позиціонуванням</h2>
+      <div class="static-box">Перший блок</div>
+      <div class="static-box">Другий блок</div>
+      <div class="static-box">Третій блок</div>
+
+      <h2>Блок з відносним позиціонуванням</h2>
+      <div class="relative-box">Цей блок зміщений</div>
+
+      <h2>Накладання елементів (z-index)</h2>
+      <div class="layers">
+        <div class="box1">Блок 1</div>
+        <div class="box2">Блок 2</div>
+      </div>
+
+      <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+    </main>
+
+    <button class="help">Допомога</button>
   </body>
 </html>
