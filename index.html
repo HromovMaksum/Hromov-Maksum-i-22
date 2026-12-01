@@ -1,125 +1,141 @@
-<title>Результати навчання студентів</title>
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>НовиниUA</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="layout">
+      <header class="header">
+        <div class="logo">
+          <h1>НовиниUA</h1>
+        </div>
+        <nav class="nav">
+          <a href="#">Головна</a>
+          <a href="#">Політика</a>
+          <a href="#">Економіка</a>
+          <a href="#">Спорт</a>
+          <a href="#">Контакти</a>
+        </nav>
+      </header>
 
-<style>
-    body {
-        font-family: Arial, sans-serif;
-        background-color: #f5f5f5;
-        padding: 40px;
-    }
+      <main class="main-content">
+        <div class="news-grid">
+          <article class="news-item">
+            <img src="images/1.jpg" alt="Feature News" />
+            <div class="news-content">
+              <span class="tag">Головне</span>
+              <h2>
+                Новий раунд переговорів щодо війни в Україні за участі Європи.
+              </h2>
+              <p>
+                Після раунду тристоронніх перемовин (Україна, США, РФ) в
+                Абу-Дабі спецпосланці президента США Стів Віткофф та Джаред
+                Кушнер прибули до...
+              </p>
+            </div>
+          </article>
 
-    h1 {
-        text-align: center;
-        color: #222;
-    }
+          <article class="news-item">
+            <img src="images/2.webp" alt="Feature News" />
+            <div class="news-content">
+              <span class="tag">Головне</span>
+              <h2>Активація діалогу між США та Китаєм перед самітом АТЕС.</h2>
+              <p>
+                Держсекретар США Марко Рубіо та міністр закордонних справ Китаю
+                Ван Ї провели телефонну розмову, під час якої обговорили питання
+                безпеки та
+              </p>
+            </div>
+          </article>
 
-    table {
-        border-collapse: collapse;
-        width: 80%;
-        margin: 30px auto;
-        background-color: white;
-    }
+          <article class="news-item">
+            <img src="images/3.jpg" alt="Feature News" />
+            <div class="news-content">
+              <h2>Відставка гендиректора Nvidia.</h2>
+              <p>
+                Дженсен Хуанг залишив посаду генерального директора компанії
+                Nvidia на тлі гучного шпигунського скандалу.
+              </p>
+            </div>
+          </article>
 
-    th,
-    td {
-        border: 1px solid #333;
-        padding: 12px;
-        text-align: center;
-    }
+          <article class="news-item">
+            <img src="images/4.webp" alt="Feature News" />
+            <div class="news-content">
+              <h2>Гігантський корал в Індійському океані.</h2>
+              <p>
+                Науковці виявили в Індійському океані колосальний корал, довжина
+                якого дорівнює приблизно сотні автобусів.
+              </p>
+            </div>
+          </article>
 
-    th {
-        background-color: #ddd;
-    }
+          <article class="news-item">
+            <img src="images/5.jpg" alt="Feature News" />
+            <div class="news-content">
+              <h2>Мікропластик змінює колір океану.</h2>
+              <p>
+                Дослідники виявили, що мікропластик в океані змінює його колір,
+                що може мати негативний вплив на морські екосистеми.
+              </p>
+            </div>
+          </article>
 
-    .student {
-        text-align: left;
-        font-weight: bold;
-    }
+          <article class="news-item">
+            <img src="images/6.webp" alt="Feature News" />
+            <div class="news-content">
+              <h2>Арешт брата угорського прем'єра міністра.</h2>
+              <p>
+                В Угорщині відправили під варту Арона Орбана, який фігурував у
+                розслідуванні щодо можливих зловживань під час видачі дозволів
+                на проживання для іноземців.
+              </p>
+            </div>
+          </article>
 
-    .summary {
-        font-weight: bold;
-        text-align: left;
-        background-color: #eee;
-    }
-</style>
-<h1>Результати навчання студентів</h1>
+          <article class="news-item">
+            <img src="images/7.jpg" alt="Feature News" />
+            <div class="news-content">
+              <h2>Мільйонний страйк в Іспанії.</h2>
+              <p>
+                У країні відбулася масштабна акція протесту за участі близько
+                мільйона людей, яка переросла у сутички.
+              </p>
+            </div>
+          </article>
 
-<table>
+          <article class="news-item">
+            <img src="images/8.jpg" alt="Feature News" />
+            <div class="news-content">
+              <h2>Рекордна лінія сортування кавунів в Італії.</h2>
+              <p>
+                В Італії запустили нову автоматизовану аграрну лінію для
+                сортування кавунів із середньою продуктивністю 100 тонн на
+                годину.
+              </p>
+            </div>
+          </article>
+        </div>
+      </main>
 
-    <!-- Верхній заголовок -->
-    <tr>
-        <th rowspan="2">Прізвище та ім'я</th>
+      <aside class="sidebar">
+        <h3>Популярне</h3>
+        <ul class="popular-news">
+          <li><a href="#">Новина 1</a></li>
+          <li><a href="#">Новина 2</a></li>
+          <li><a href="#">Новина 3</a></li>
+          <li><a href="#">Новина 4</a></li>
+          <li><a href="#">Новина 5</a></li>
+        </ul>
+      </aside>
 
-        <th colspan="2">
-            Практичні роботи
-        </th>
-
-        <th rowspan="2">Тест</th>
-
-        <th rowspan="2">Підсумкова оцінка</th>
-    </tr>
-
-    <!-- Другий рядок заголовка -->
-    <tr>
-        <th>Практична робота №1</th>
-        <th>Практична робота №2</th>
-    </tr>
-
-
-    <!-- Студент 1 -->
-    <tr>
-        <td class="student">Іваненко Іван</td>
-        <td>10</td>
-        <td>10</td>
-        <td>11</td>
-        <td>10</td>
-    </tr>
-
-
-    <!-- Студент 2 -->
-    <tr>
-        <td class="student">Петренко Петро</td>
-        <td>8</td>
-        <td>8</td>
-        <td>9</td>
-        <td>8</td>
-    </tr>
-
-
-    <!-- Студент 3 -->
-    <tr>
-        <td class="student">Шевченко Анна</td>
-        <td>12</td>
-        <td>12</td>
-        <td>11</td>
-        <td>12</td>
-    </tr>
-
-
-    <!-- Студент 4 -->
-    <tr>
-        <td class="student">Коваленко Максим</td>
-        <td>9</td>
-        <td>9</td>
-        <td>10</td>
-        <td>9</td>
-    </tr>
-
-
-    <!-- Студент 5 -->
-    <tr>
-        <td class="student">Мельник Олег</td>
-        <td>7</td>
-        <td>7</td>
-        <td>8</td>
-        <td>7</td>
-    </tr>
-
-
-    <!-- Підсумкова частина -->
-    <tr>
-        <td colspan="5" class="summary">
-            Кількість студентів: 5
-        </td>
-    </tr>
-
-</table>
+      <footer class="footer">
+        <p>&copy; 2026 НовиниUA. Всі права захищені.</p>
+      </footer>
+    </div>
+  </body>
+</html>
